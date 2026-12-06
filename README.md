@@ -1,6 +1,6 @@
 # A²ODA: numerical experiments
 
-Code for the numerical experiments in *A simple adaptive accelerated optimistic dual averaging method for unconstrained convex optimization in p-norm geometry* (B. Li, D. Zhou, C. He).
+Code for the numerical experiments in *A simple adaptive accelerated optimistic dual averaging method for unconstrained convex optimization in p-norm geometry*.
 
 | Notebook | Content |
 |---|---|

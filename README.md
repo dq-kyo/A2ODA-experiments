@@ -1,6 +1,10 @@
 # A²ODA: numerical experiments
 
-Code for the numerical experiments in *A simple adaptive accelerated optimistic dual averaging method for unconstrained convex optimization in p-norm geometry*.
+This repository contains the numerical experiment code and Lean 4 formalization for *A simple adaptive accelerated optimistic dual averaging method for unconstrained convex optimization in p-norm geometry*.
+
+In the paper, we introduce A²ODA and explain the reasoning behind its design. We show why we combine optimistic dual averaging with acceleration and how an aggregated affine lower model and a Lyapunov bound lead to the adaptive regularization rule. We prove that the iterates remain bounded, establish convergence rates under gap-dependent local smoothness, and evaluate the method on spline fitting, sparse recovery, and $\ell_r$ regression.
+
+The Lean 4 formalization verifies the proofs of iterate boundedness, convergence rates, and calibration guarantees. [Lean 4 source code](A2ODA-lean/)
 
 | Notebook | Content |
 |---|---|
